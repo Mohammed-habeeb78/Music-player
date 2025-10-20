@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify</title>
+    <link rel="stylesheet" href="spotify.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous">
+    
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+<body>
+    <div class="navbar">
+        <div class="logo">
+            <img  class="logo" src="C:\Users\Administrator\Desktop\Frontend\CSS\Clone websites\Spotify Clone\logo.png" alt="spotify logo">
+        </div>
+        <div class="nav-button">
+            <a class="home-button nav-button-style" href="#">Home</a>\
+            <a class="contact-button nav-button-style"  href="#">Contact Us</a>\
+            <a  class="nav-button-style" href="#">Sign In</a>\
+            <a class="nav-button-style" href="#">About Us</a>\
+        </div>
+        <div class="search-section">
+            <input class="search-bar" type="text" placeholder="Search Songs">
+            <button class="search-button">Search</button>
+        </div>
+        <div class="account">
+            <img class="acc-img" src="acc.jpg" alt="account">
+                <select id="down-arrow"></select>
+        </div>
+    </div>
+    <div class="songs-section">
+            <div class="songs">
+                <div class="box">
+                    <img  class="song-cover" src="acc.jpg" alt=""> <p class="songName" >haath band</p><i id="0" class="fa-solid  fa-circle-play  a" id="masterPlay"></i>
+                </div>
+                <div class="box">
+                    <img  class="song-cover" src="acc.jpg" alt=""> <p class="songName">Wasted</p><i id="1" class="fa-solid  fa-circle-play a" id="masterPlay"></i>
+                </div>
+                <div class="box"><img  class="song-cover" src="acc.jpg" alt=""> <p class="songName">Meherbaan</p> <i id="2" class="fa-solid  fa-circle-play a" id="masterPlay"></i></div>
+                <div class="box">
+                    <img  class="song-cover" src="acc.jpg" alt=""> <p class="songName">Run Out Of time</p><i id="3" class="fa-solid  fa-circle-play a" id="masterPlay"></i>
+                </div>
+                <div class="box">
+                    <img  class="song-cover" src="acc.jpg" alt=""> <p class="songName">Warcry</p> <i id="4" class="fa-solid  fa-circle-play a" id="masterPlay"></i>
+                </div>
+                <div class="box">
+                    <img  class="song-cover" src="acc.jpg" alt=""> <p class="songName">Munde Busy</p> <i id="5" class="fa-solid  fa-circle-play a" id="masterPlay"></i>
+                </div>
+                <div class="box">
+                    <img  class="song-cover" src="acc.jpg" alt=""> <p class="songName">Kaun Talha</p> <i id="6" class="fa-solid a fa-circle-play " id="masterPlay"></i>
+                </div>
+                <div class="box">
+                    <img  class="song-cover" src="acc.jpg" alt=""> <p class="songName">Jhol</p> <i id="7" class="fa-solid  fa-circle-play a" id="masterPlay" ></i>
+                </div>
+            </div>
+    </div>
+    <div class="song-player">
+        <span id="song-info masterSongName">Haath bandh</span>
+        <input id="progressBar" value="0" class="song-timeline" type="range" min="0" max="100"> <br>
+        <div class="song-button">
+            <i class="fa-solid fa-3x  fa-backward b" id="previous"></i>
+            <i class="fa-solid fa-3x fa-circle-play b" id="masterPlay"></i>
+            <i class="fa-solid fa-3x  fa-forward b" id="next"></i>
+        </div>
+    </div>
+   
+      <script src="spotify.js"></script>
+</body>
+</html>
